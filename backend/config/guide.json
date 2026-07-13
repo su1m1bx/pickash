@@ -1,0 +1,27 @@
+{
+  "PET": {
+    "label": "PET (페트병)",
+    "guide": "라벨을 제거하고 뚜껑을 분리한 후 찌그러뜨려 분리배출하세요.",
+    "icon": "pet"
+  },
+  "CAN": {
+    "label": "CAN (캔/금속)",
+    "guide": "이물질을 제거하고 찌그러뜨려 분리배출하세요.",
+    "icon": "can"
+  },
+  "PLASTIC": {
+    "label": "PLASTIC (플라스틱)",
+    "guide": "내용물을 비우고 일반플라스틱으로 분리배출하세요.",
+    "icon": "plastic"
+  },
+  "GENERAL": {
+    "label": "GENERAL (일반쓰레기)",
+    "guide": "해당 품목은 일반쓰레기로 배출하세요.",
+    "icon": "general"
+  },
+  "UNKNOWN": {
+    "label": "인식 불가",
+    "guide": "객체를 인식할 수 없습니다. 조명을 확인하고 объект를 화면 중앙에 놓아주세요.",
+    "icon": "unknown"
+  }
+}

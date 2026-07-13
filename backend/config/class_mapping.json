@@ -1,0 +1,18 @@
+{
+  "bottle": "PET",
+  "cup": "PLASTIC",
+  "wine glass": "GENERAL",
+  "bowl": "GENERAL",
+  "backpack": "GENERAL",
+  "handbag": "PLASTIC",
+  "suitcase": "GENERAL",
+  "can": "CAN",
+  "cardboard": "GENERAL",
+  "drink carton": "GENERAL",
+  "glass bottle": "GENERAL",
+  "paper": "GENERAL",
+  "plastic bag": "PLASTIC",
+  "plastic bottle": "PET",
+  "plastic bottle cap": "PET",
+  "pop tab": "CAN"
+}
