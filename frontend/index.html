@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PICKASH - AI 분리배출 도우미</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">PICKASH</h1>
+        <p class="header__subtitle">AI 스마트 분리배출 도우미</p>
+    </header>
+
+    <main class="main">
+        <section class="camera-section">
+            <div class="camera-container">
+                <video id="camera" class="camera__video" autoplay playsinline></video>
+                <canvas id="overlay" class="camera__overlay"></canvas>
+                <div id="camera-placeholder" class="camera__placeholder">
+                    <span class="camera__placeholder-text">카메라를 시작하려면 아래 버튼을 누르세요</span>
+                </div>
+            </div>
+            <div class="camera-controls">
+                <button id="btn-start" class="btn btn--primary">카메라 시작</button>
+                <button id="btn-stop" class="btn btn--danger" disabled>카메라 중지</button>
+            </div>
+            <div id="status" class="status">
+                <span id="status-text" class="status__text">대기 중</span>
+                <span id="fps-display" class="status__fps"></span>
+            </div>
+        </section>
+
+        <aside class="guide-panel">
+            <h2 class="guide-panel__title">분리배출 가이드</h2>
+            <div id="guide-content" class="guide-panel__content">
+                <p class="guide-panel__empty">객체를 카메라에 비추면 가이드가 표시됩니다.</p>
+            </div>
+            <div id="detection-info" class="detection-info">
+                <h3 class="detection-info__title">탐지 결과</h3>
+                <ul id="detection-list" class="detection-info__list"></ul>
+            </div>
+        </aside>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
